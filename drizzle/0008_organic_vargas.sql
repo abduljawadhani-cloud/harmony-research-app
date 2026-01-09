@@ -1,0 +1,2 @@
+ALTER TABLE `doctors` MODIFY COLUMN `licenseNumber` varchar(100);--> statement-breakpoint
+ALTER TABLE `doctors` MODIFY COLUMN `status` enum('pending','approved','rejected') NOT NULL DEFAULT 'approved';

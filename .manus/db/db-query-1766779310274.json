@@ -1,0 +1,14 @@
+{
+  "query": "SELECT COUNT(*) as total_doctors, status FROM doctors GROUP BY status;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4STBxQbDBRKCz1J.root --database WoVtwypCA4BPRiKmH3dymo --execute SELECT COUNT(*) as total_doctors, status FROM doctors GROUP BY status;",
+  "rows": [
+    {
+      "total_doctors": "13",
+      "status": "approved"
+    }
+  ],
+  "messages": [],
+  "stdout": "total_doctors\tstatus\n13\tapproved\n",
+  "stderr": "",
+  "execution_time_ms": 149
+}

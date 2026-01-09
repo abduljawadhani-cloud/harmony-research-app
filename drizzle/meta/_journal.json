@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1766705785510,
+      "tag": "0000_yellow_karnak",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1766705905774,
+      "tag": "0001_sweet_pandemic",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1766709092976,
+      "tag": "0002_sloppy_kree",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1766709708268,
+      "tag": "0003_opposite_silhouette",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1766710622650,
+      "tag": "0004_abandoned_slyde",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1766712004488,
+      "tag": "0005_fine_star_brand",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1766712734363,
+      "tag": "0006_serious_smiling_tiger",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1766713240031,
+      "tag": "0007_whole_fixer",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1766760000664,
+      "tag": "0008_organic_vargas",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1766787948808,
+      "tag": "0009_swift_silver_surfer",
+      "breakpoints": true
+    }
+  ]
+}

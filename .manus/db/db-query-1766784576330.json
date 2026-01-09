@@ -1,0 +1,45 @@
+{
+  "query": "SELECT id, patientName, patientPhone, doctorId, createdAt FROM cases ORDER BY createdAt DESC LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4STBxQbDBRKCz1J.root --database WoVtwypCA4BPRiKmH3dymo --execute SELECT id, patientName, patientPhone, doctorId, createdAt FROM cases ORDER BY createdAt DESC LIMIT 5;",
+  "rows": [
+    {
+      "id": "90004",
+      "patientName": "محم",
+      "patientPhone": "0926814307",
+      "doctorId": "60001",
+      "createdAt": "2025-12-26 21:25:30"
+    },
+    {
+      "id": "90003",
+      "patientName": "مهند السائح",
+      "patientPhone": "0926814307",
+      "doctorId": "60001",
+      "createdAt": "2025-12-26 21:23:43"
+    },
+    {
+      "id": "90002",
+      "patientName": "مهى علي",
+      "patientPhone": "0926814307",
+      "doctorId": "60002",
+      "createdAt": "2025-12-26 21:10:15"
+    },
+    {
+      "id": "90001",
+      "patientName": "محمد محمد",
+      "patientPhone": "0926814307",
+      "doctorId": "60001",
+      "createdAt": "2025-12-26 20:59:47"
+    },
+    {
+      "id": "30012",
+      "patientName": "Test Patient",
+      "patientPhone": "0912345678",
+      "doctorId": "1",
+      "createdAt": "2025-12-26 03:29:04"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientName\tpatientPhone\tdoctorId\tcreatedAt\n90004\tمحم\t0926814307\t60001\t2025-12-26 21:25:30\n90003\tمهند السائح\t0926814307\t60001\t2025-12-26 21:23:43\n90002\tمهى علي\t0926814307\t60002\t2025-12-26 21:10:15\n90001\tمحمد محمد\t0926814307\t60001\t2025-12-26 20:59:47\n30012\tTest Patient\t0912345678\t1\t2025-12-26 03:29:04\n",
+  "stderr": "",
+  "execution_time_ms": 61
+}

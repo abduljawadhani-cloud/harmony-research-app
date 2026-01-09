@@ -1,0 +1,114 @@
+{
+  "query": "SELECT id, name, specialty, city, status, createdAt FROM doctors ORDER BY createdAt DESC LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4STBxQbDBRKCz1J.root --database WoVtwypCA4BPRiKmH3dymo --execute SELECT id, name, specialty, city, status, createdAt FROM doctors ORDER BY createdAt DESC LIMIT 20;",
+  "rows": [
+    {
+      "id": "30004",
+      "name": "Dr. Professional Test",
+      "specialty": "Genetics",
+      "city": "Tripoli",
+      "status": "approved",
+      "createdAt": "2025-12-26 03:29:03"
+    },
+    {
+      "id": "30003",
+      "name": "د هاني عبدالحكيم",
+      "specialty": "طب العظام",
+      "city": "الزاوية",
+      "status": "approved",
+      "createdAt": "2025-12-26 03:11:18"
+    },
+    {
+      "id": "30002",
+      "name": "Dr. Professional Test",
+      "specialty": "Genetics",
+      "city": "Tripoli",
+      "status": "approved",
+      "createdAt": "2025-12-26 02:53:37"
+    },
+    {
+      "id": "30001",
+      "name": "Dr. Professional Test",
+      "specialty": "Genetics",
+      "city": "Tripoli",
+      "status": "approved",
+      "createdAt": "2025-12-26 02:46:06"
+    },
+    {
+      "id": "9",
+      "name": "Dr. Professional Test",
+      "specialty": "Genetics",
+      "city": "Tripoli",
+      "status": "approved",
+      "createdAt": "2025-12-26 01:56:00"
+    },
+    {
+      "id": "8",
+      "name": "Dr. Professional Test",
+      "specialty": "Genetics",
+      "city": "Tripoli",
+      "status": "approved",
+      "createdAt": "2025-12-26 01:48:51"
+    },
+    {
+      "id": "7",
+      "name": "Dr. Professional Test",
+      "specialty": "Genetics",
+      "city": "Tripoli",
+      "status": "approved",
+      "createdAt": "2025-12-26 01:48:35"
+    },
+    {
+      "id": "2",
+      "name": "د. أحمد محمد",
+      "specialty": "طب الأطفال",
+      "city": "طرابلس",
+      "status": "approved",
+      "createdAt": "2025-12-26 01:25:10"
+    },
+    {
+      "id": "5",
+      "name": "د. ليلى محمود",
+      "specialty": "النساء والتوليد",
+      "city": "سبها",
+      "status": "approved",
+      "createdAt": "2025-12-26 01:25:10"
+    },
+    {
+      "id": "6",
+      "name": "د. عمر يوسف",
+      "specialty": "الأنف والأذن والحنجرة",
+      "city": "الزاوية",
+      "status": "approved",
+      "createdAt": "2025-12-26 01:25:10"
+    },
+    {
+      "id": "3",
+      "name": "د. فاطمة علي",
+      "specialty": "الطب الباطني",
+      "city": "بنغازي",
+      "status": "approved",
+      "createdAt": "2025-12-26 01:25:10"
+    },
+    {
+      "id": "4",
+      "name": "د. محمد خالد",
+      "specialty": "الجراحة",
+      "city": "مصراتة",
+      "status": "approved",
+      "createdAt": "2025-12-26 01:25:10"
+    },
+    {
+      "id": "1",
+      "name": "د. هاني عبدالجواد",
+      "specialty": "طب العظام",
+      "city": "الزاوية",
+      "status": "approved",
+      "createdAt": "2025-12-25 23:43:10"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tspecialty\tcity\tstatus\tcreatedAt\n30004\tDr. Professional Test\tGenetics\tTripoli\tapproved\t2025-12-26 03:29:03\n30003\tد هاني عبدالحكيم\tطب العظام\tالزاوية\tapproved\t2025-12-26 03:11:18\n30002\tDr. Professional Test\tGenetics\tTripoli\tapproved\t2025-12-26 02:53:37\n30001\tDr. Professional Test\tGenetics\tTripoli\tapproved\t2025-12-26 02:46:06\n9\tDr. Professional Test\tGenetics\tTripoli\tapproved\t2025-12-26 01:56:00\n8\tDr. Professional Test\tGenetics\tTripoli\tapproved\t2025-12-26 01:48:51\n7\tDr. Professional Test\tGenetics\tTripoli\tapproved\t2025-12-26 01:48:35\n2\tد. أحمد محمد\tطب الأطفال\tطرابلس\tapproved\t2025-12-26 01:25:10\n5\tد. ليلى محمود\tالنساء والتوليد\tسبها\tapproved\t2025-12-26 01:25:10\n6\tد. عمر يوسف\tالأنف والأذن والحنجرة\tالزاوية\tapproved\t2025-12-26 01:25:10\n3\tد. فاطمة علي\tالطب الباطني\tبنغازي\tapproved\t2025-12-26 01:25:10\n4\tد. محمد خالد\tالجراحة\tمصراتة\tapproved\t2025-12-26 01:25:10\n1\tد. هاني عبدالجواد\tطب العظام\tالزاوية\tapproved\t2025-12-25 23:43:10\n",
+  "stderr": "",
+  "execution_time_ms": 54
+}

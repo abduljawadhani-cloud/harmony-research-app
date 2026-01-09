@@ -1,0 +1,13 @@
+{
+  "query": "SELECT COUNT(*) as total_cases FROM cases;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4STBxQbDBRKCz1J.root --database WoVtwypCA4BPRiKmH3dymo --execute SELECT COUNT(*) as total_cases FROM cases;",
+  "rows": [
+    {
+      "total_cases": "65"
+    }
+  ],
+  "messages": [],
+  "stdout": "total_cases\n65\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

@@ -1,0 +1,90 @@
+{
+  "query": "SELECT id, patientName, patientPhone, doctorId, qrCode, createdAt FROM cases ORDER BY createdAt DESC LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4STBxQbDBRKCz1J.root --database WoVtwypCA4BPRiKmH3dymo --execute SELECT id, patientName, patientPhone, doctorId, qrCode, createdAt FROM cases ORDER BY createdAt DESC LIMIT 10;",
+  "rows": [
+    {
+      "id": "60002",
+      "patientName": "مهند السائح",
+      "patientPhone": "0914994129",
+      "doctorId": "30003",
+      "qrCode": "LY-MET-2025-001",
+      "createdAt": "2025-12-26 19:36:22"
+    },
+    {
+      "id": "60001",
+      "patientName": "مهند السائح",
+      "patientPhone": "0914994129",
+      "doctorId": "30003",
+      "qrCode": "LY-MET-2025-001",
+      "createdAt": "2025-12-26 19:23:11"
+    },
+    {
+      "id": "30012",
+      "patientName": "Test Patient",
+      "patientPhone": "0912345678",
+      "doctorId": "1",
+      "qrCode": "TEST-QR-789",
+      "createdAt": "2025-12-26 03:29:04"
+    },
+    {
+      "id": "30011",
+      "patientName": "Test Patient",
+      "patientPhone": "0912345678",
+      "doctorId": "1",
+      "qrCode": "TEST-QR-456",
+      "createdAt": "2025-12-26 03:29:04"
+    },
+    {
+      "id": "30009",
+      "patientName": "Test Patient for Success Story",
+      "patientPhone": "+218911234567",
+      "doctorId": "30004",
+      "qrCode": "PROF-1766719743330",
+      "createdAt": "2025-12-26 03:29:03"
+    },
+    {
+      "id": "30010",
+      "patientName": "Test Patient",
+      "patientPhone": "0912345678",
+      "doctorId": "1",
+      "qrCode": "TEST-QR-123",
+      "createdAt": "2025-12-26 03:29:03"
+    },
+    {
+      "id": "30006",
+      "patientName": "Test Patient",
+      "patientPhone": "0912345678",
+      "doctorId": "1",
+      "qrCode": "TEST-QR-123",
+      "createdAt": "2025-12-26 02:53:38"
+    },
+    {
+      "id": "30008",
+      "patientName": "Test Patient",
+      "patientPhone": "0912345678",
+      "doctorId": "1",
+      "qrCode": "TEST-QR-789",
+      "createdAt": "2025-12-26 02:53:38"
+    },
+    {
+      "id": "30007",
+      "patientName": "Test Patient",
+      "patientPhone": "0912345678",
+      "doctorId": "1",
+      "qrCode": "TEST-QR-456",
+      "createdAt": "2025-12-26 02:53:38"
+    },
+    {
+      "id": "30005",
+      "patientName": "Test Patient for Success Story",
+      "patientPhone": "+218911234567",
+      "doctorId": "30002",
+      "qrCode": "PROF-1766717617636",
+      "createdAt": "2025-12-26 02:53:37"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientName\tpatientPhone\tdoctorId\tqrCode\tcreatedAt\n60002\tمهند السائح\t0914994129\t30003\tLY-MET-2025-001\t2025-12-26 19:36:22\n60001\tمهند السائح\t0914994129\t30003\tLY-MET-2025-001\t2025-12-26 19:23:11\n30012\tTest Patient\t0912345678\t1\tTEST-QR-789\t2025-12-26 03:29:04\n30011\tTest Patient\t0912345678\t1\tTEST-QR-456\t2025-12-26 03:29:04\n30009\tTest Patient for Success Story\t+218911234567\t30004\tPROF-1766719743330\t2025-12-26 03:29:03\n30010\tTest Patient\t0912345678\t1\tTEST-QR-123\t2025-12-26 03:29:03\n30006\tTest Patient\t0912345678\t1\tTEST-QR-123\t2025-12-26 02:53:38\n30008\tTest Patient\t0912345678\t1\tTEST-QR-789\t2025-12-26 02:53:38\n30007\tTest Patient\t0912345678\t1\tTEST-QR-456\t2025-12-26 02:53:38\n30005\tTest Patient for Success Story\t+218911234567\t30002\tPROF-1766717617636\t2025-12-26 02:53:37\n",
+  "stderr": "",
+  "execution_time_ms": 50
+}
